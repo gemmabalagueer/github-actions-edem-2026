@@ -1,0 +1,11 @@
+on:
+workflow_dispatch:
+jobs:
+  example:
+    runs-on: ubuntu-latest
+    steps:
+    - name: First Step
+      run: echo "This is an example of a workflow with multiple steps"
+    - name: Second Step
+      run: echo "This is the second step of the workflow"
+      
